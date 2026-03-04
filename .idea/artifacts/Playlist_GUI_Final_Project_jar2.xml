@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Playlist_GUI_Final_Project:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/Playlist_GUI_Final_Project_jar2</output-path>
+    <root id="archive" name="Playlist_GUI_Final_Project.jar">
+      <element id="module-output" name="Playlist_GUI_Final_Project" />
+    </root>
+  </artifact>
+</component>
